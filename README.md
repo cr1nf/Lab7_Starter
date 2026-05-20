@@ -1,6 +1,4 @@
-
-
-
-
-
-
+1. I would fit my automated tests within a Github action that runs whenever code is pushed because it would be more automated and faster if we were to have tests in Github to pass. It would also help prevent pushing not-working code into the main branch
+2. No
+3. Navigation mode analyzes the website as you "enter" it while snapshot analyzes the website as it is, so whatever is on the website as of that moment is a part of the analysis.
+4. Based on the lighthouse results, some ways we can do to improve the CSE 110 Shop is by avoiding chaining critical results, the html element should have a lang attribute, and add a meta description of the document.
